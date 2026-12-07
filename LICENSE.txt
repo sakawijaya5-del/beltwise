@@ -1,0 +1,10 @@
+BeltWise licence
+
+1. You may use BeltWise free of charge, at home or at work, on as many computers as you like.
+2. You may share the original, unchanged installer free of charge. You may not sell it, change it, or publish it under another name.
+3. The reports and files you make with BeltWise are yours.
+4. BeltWise is a design aid. The results are estimates. A qualified engineer must check them before anything is ordered, built or operated.
+5. BeltWise is provided "as is", without any warranty. To the extent permitted by law, the author is not liable for any loss or damage that comes from using it.
+6. BeltWise contains open-source software (Electron, Chromium, Node.js and bytenode) under their own licences, which are installed with the app.
+
+BeltWise is an independent product. It is not made, endorsed or approved by CEMA, ISO, DIN, IEC or any equipment manufacturer.
